@@ -34,7 +34,7 @@ The project processes public financial data across quarterly and annual records,
 ## 🛠️ Tech Stack & Tools
 
 * **Business Intelligence / Data Visualization:** Microsoft Power BI
-* **Data Processing & Modeling:** Python (Pandas, NumPy, Scikit-Learn) / Excel
+* **Data Processing & Modeling:** Power query/ Excel
 * **Version Control:** Git & GitHub
 * **Environment:** Visual Studio Code (VS Code)
 

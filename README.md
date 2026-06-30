@@ -21,6 +21,19 @@ The project processes public financial data across quarterly and annual records,
 * **Liability & Equity Projections:** Models balance sheet expansions to provide actionable, prescriptive business recommendations for mitigating financial risks.
 
 ---
+## Visualizations
+<table>
+  <tr>
+    <td align="center"><b>Clustering Analysis</b></td>
+    <td align="center"><b>Time Series Analysis</b></td>
+    <td align="center"><b>Predictive Analysis</b></td>
+  </tr>
+  <tr>
+    <td><img src="Clustering Analysis.png" width="300"/></td>
+    <td><img src="Time series Analysis.png" width="300"/></td>
+    <td><img src="Predictive Analysis.png" width="300"/></td>
+  </tr>
+</table>
 
 ## 📊 Dataset & Attached Artifacts
 

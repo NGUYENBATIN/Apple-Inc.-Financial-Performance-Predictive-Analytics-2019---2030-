@@ -1,47 +1,50 @@
-# 🍏 Apple Inc. Financial Performance & Predictive Analytics (2019 - 2030)
+# Apple Inc. Financial Performance & Predictive Analytics (2019–2030)
 
-A comprehensive financial data analytics project that evaluates the historic performance of **Apple Inc. (NASDAQ: AAPL)** from 2019 to 2023, explores structural compositions of its balance sheet, and delivers multi-horizon predictive forecasting up to 2030.
+This Power BI project explores Apple’s historical financial performance, groups quarterly balance-sheet observations, and visualizes projected trends through 2030. The source CSV contains quarterly observations labeled 2018–2023, with partial coverage at both ends.
 
----
+## Analysis
 
-## 📂 Project Structure & Core Objectives
+- **Time series:** Tracks product and service net sales, cost of goods sold, and net income across the available periods.
+- **Clustering:** Groups quarterly observations by liabilities and shareholders’ equity to examine patterns in capital structure.
+- **Predictive analysis:** Displays trends for annual net sales and total liabilities plus shareholders’ equity. The chart uses 2023 as the anchor and shows projections for 2024–2030.
+- **Prescriptive analysis:** Discusses sales diversification, innovation, and financial risk management in the project report.
 
-The project processes public financial data across quarterly and annual records, focusing on three major analytical pillars:
+## Visualizations
 
-### 1. 📈 Time Series Analysis (Financial Performance)
-* Evaluates historical trends of **Net Sales** (Products vs. Services), Cost of Goods Sold (COGS), and Net Income.
-* Examines growth trajectories and profitability metrics over the fiscal years 2019–2023.
+| Clustering Analysis | Time Series Analysis | Predictive Analysis |
+| --- | --- | --- |
+| [![Clustering analysis of liabilities and shareholders’ equity](Clustering%20Analysis.png)](Clustering%20Analysis.png) | [![Time series of Apple’s financial performance](Time%20series%20Analysis.png)](Time%20series%20Analysis.png) | [![Historical and projected trends for net sales and total liabilities plus shareholders’ equity](Predictive%20Analysis.png)](Predictive%20Analysis.png) |
 
-### 2. 🧩 Clustering Analysis (Capital & Liability Structure)
-* Groups structural balance sheet configurations by examining **Total Liabilities** and **Shareholders' Equity**.
-* Analyzes debt-to-equity relationships and risk management frameworks behind Apple's capital decisions.
+### Predictive analysis values
 
-### 3. 🔮 Predictive & Prescriptive Modeling (2025 - 2030 Predictions)
-* **Net Sales Trend Forecasting:** Utilizes statistical/predictive modeling to project future revenues for horizons 2025 and 2030.
-* **Liability & Equity Projections:** Models balance sheet expansions to provide actionable, prescriptive business recommendations for mitigating financial risks.
+Values are rounded as displayed in the updated dashboard image, which uses an `M` suffix. The balance-sheet chart sums the available quarterly observations within each year.
 
----
+| Year | Series | Total liabilities + shareholders’ equity | Net sales |
+| --- | --- | ---: | ---: |
+| 2023 | Historical anchor | 1.02M | 0.27M |
+| 2024 | Projected | 1.12M | 0.30M |
+| 2025 | Projected | 1.22M | 0.34M |
+| 2026 | Projected | 1.31M | 0.38M |
+| 2027 | Projected | 1.41M | 0.42M |
+| 2028 | Projected | 1.51M | 0.46M |
+| 2029 | Projected | 1.61M | 0.50M |
+| 2030 | Projected | 1.71M | 0.54M |
 
-## 📊 Dataset & Attached Artifacts
+The supplied PDF documents separate 2025 and 2030 forecasts with uncertainty bounds. Its estimates differ from the values shown in the updated image above.
 
-* `dataset.csv`: The cleaned historic financial dataset used for analysis.
-* `Dashboard.pbix`: Interactive Power BI Dashboard showcasing exploratory data analysis (EDA), automated KPI trackers, and visualized trend horizons.
-* `Report document.pdf`: Detailed research documentation outlining the methodology, clustering parameters, and prescriptive strategic conclusions.
-* `Link dataset.docx`: Reference document containing external data sources.
+## Project files
 
----
+| File | Contents |
+| --- | --- |
+| [Dashboard.pbix](Dashboard.pbix) | Interactive Power BI report |
+| [Apple Financial Performance Report.pdf](Apple%20Financial%20Performance%20Report.pdf) | Written analysis, forecasts, recommendations, and references |
+| [dataset.csv](dataset.csv) | Quarterly financial data used in the project |
+| [Link dataset.docx](Link%20dataset.docx) | Dataset reference links |
 
-## 🛠️ Tech Stack & Tools
+## Open the dashboard
 
-* **Business Intelligence / Data Visualization:** Microsoft Power BI
-* **Data Processing & Modeling:** Python (Pandas, NumPy, Scikit-Learn) / Excel
-* **Version Control:** Git & GitHub
-* **Environment:** Visual Studio Code (VS Code)
+```bash
+git clone https://github.com/NGUYENBATIN/Apple-Inc.-Financial-Performance-Predictive-Analytics-2019---2030-.git
+```
 
----
-
-## 🚀 How to Run the Project
-
-1. **Clone the Repository:**
-   ```bash
-   git clone [https://github.com/NGUYENBATIN/Apple-Inc.-Financial-Performance-Predictive-Analytics-2019---2030-.git](https://github.com/NGUYENBATIN/Apple-Inc.-Financial-Performance-Predictive-Analytics-2019---2030-.git)
+Open `Dashboard.pbix` in Power BI Desktop on Windows. If Power Query asks for the CSV location during refresh, point it to the local `dataset.csv`. The visualization table above provides previews directly on GitHub.

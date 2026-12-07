@@ -15,22 +15,12 @@ This Power BI project explores Apple’s historical financial performance, group
 | --- | --- | --- |
 | [![Clustering analysis of liabilities and shareholders’ equity](Clustering%20Analysis.png)](Clustering%20Analysis.png) | [![Time series of Apple’s financial performance](Time%20series%20Analysis.png)](Time%20series%20Analysis.png) | [![Historical and projected trends for net sales and total liabilities plus shareholders’ equity](Predictive%20Analysis.png)](Predictive%20Analysis.png) |
 
-### Predictive analysis values
+### Forecast highlights
 
-Values are rounded as displayed in the updated dashboard image, which uses an `M` suffix. The balance-sheet chart sums the available quarterly observations within each year.
+- **Net sales** are projected to rise from 0.34M in 2025 to 0.54M in 2030.
+- **Total liabilities plus shareholders’ equity**, summed across the available quarters in each year, are projected to rise from 1.22M in 2025 to 1.71M in 2030.
 
-| Year | Series | Total liabilities + shareholders’ equity | Net sales |
-| --- | --- | ---: | ---: |
-| 2023 | Historical anchor | 1.02M | 0.27M |
-| 2024 | Projected | 1.12M | 0.30M |
-| 2025 | Projected | 1.22M | 0.34M |
-| 2026 | Projected | 1.31M | 0.38M |
-| 2027 | Projected | 1.41M | 0.42M |
-| 2028 | Projected | 1.51M | 0.46M |
-| 2029 | Projected | 1.61M | 0.50M |
-| 2030 | Projected | 1.71M | 0.54M |
-
-The revised report discusses these projections in Section 3 and shows the two series in Figures 4 and 5.
+Figures 4 and 5 show the full 2024–2030 projections. [See Section 3 of the report](Apple%20Financial%20Performance%20Report.pdf#page=6).
 
 ## Project files
 

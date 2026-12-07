@@ -41,6 +41,11 @@ The supplied PDF documents separate 2025 and 2030 forecasts with uncertainty bou
 | [dataset.csv](dataset.csv) | Quarterly financial data used in the project |
 | [Link dataset.docx](Link%20dataset.docx) | Dataset reference links |
 
+## Tools
+
+- Microsoft Power BI for reporting and visualization
+- Power Query and Excel for data preparation
+
 ## Open the dashboard
 
 ```bash

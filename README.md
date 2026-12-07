@@ -30,7 +30,7 @@ Values are rounded as displayed in the updated dashboard image, which uses an `M
 | 2029 | Projected | 1.61M | 0.50M |
 | 2030 | Projected | 1.71M | 0.54M |
 
-The supplied PDF documents separate 2025 and 2030 forecasts with uncertainty bounds. Its estimates differ from the values shown in the updated image above.
+The revised report discusses these projections in Section 3 and shows the two series in Figures 4 and 5.
 
 ## Project files
 
